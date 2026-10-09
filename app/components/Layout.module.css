@@ -1,0 +1,37 @@
+.cabecalho {
+  background: #0f172a;
+  color: white;
+  padding: 18px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  color: white;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.navegacao {
+  display: flex;
+  gap: 24px;
+}
+
+.navegacao a {
+  color: white;
+  text-decoration: none;
+}
+
+.navegacao a:hover {
+  color: #5eead4;
+}
+
+.rodape {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}

@@ -1,0 +1,47 @@
+.card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
+}
+
+.imagem {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.conteudo {
+  padding: 22px;
+}
+
+.conteudo h2 {
+  font-size: 22px;
+}
+
+.conteudo p {
+  color: #64748b;
+  line-height: 1.6;
+  margin: 12px 0 22px;
+}
+
+.botao {
+  display: inline-block;
+  background: #0f766e;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.botao:hover {
+  background: #115e59;
+}
