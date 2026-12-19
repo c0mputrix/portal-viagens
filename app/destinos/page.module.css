@@ -1,9 +1,19 @@
+@keyframes subir {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 
 .pagina {
   min-height: 100vh;
-  padding: 48px 24px;
-  background-color: #f1f5f9;
-  color: #0f172a;
+  padding: 56px 24px;
+  background: linear-gradient(180deg, #eef2ff, #fdf2f8);
+  color: #1e1b4b;
 }
 
 .container {
@@ -12,20 +22,41 @@
 }
 
 .titulo {
-  font-size: 36px;
+  font-size: clamp(32px, 5vw, 46px);
+  font-weight: 800;
   text-align: center;
   margin-bottom: 12px;
+  background: linear-gradient(90deg, #0ea5e9, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .subtitulo {
   text-align: center;
   font-size: 18px;
-  color: #475569;
-  margin-bottom: 40px;
+  color: #4b5563;
+  margin-bottom: 44px;
 }
 
 .grade {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 28px;
+}
+
+.grade > * {
+  animation: subir 0.6s ease both;
+}
+
+.grade > *:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.grade > *:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.grade > *:nth-child(4) {
+  animation-delay: 0.3s;
 }

@@ -2,7 +2,7 @@
 
 Site de destinos de viagem feito com Next.js.
 
-🔗 **Site publicado:** https://SEU-PROJETO.vercel.app
+**Site publicado:** https://portal-viagens-wine.vercel.app
 
 ## Como rodar localmente
 npm ci
