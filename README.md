@@ -5,8 +5,11 @@ Site de destinos de viagem feito com Next.js.
 **Site publicado:** https://portal-viagens-wine.vercel.app
 
 ## Como rodar localmente
+
+```bash
 npm ci
 npm run dev
+```
 
 ## Scripts
 - `npm run lint`: ESLint
